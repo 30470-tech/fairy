@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ผลงาน | Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Sarabun',sans-serif;color:#2E2447;background:#fff}h1,h2,h3,.serif{font-family:'Noto Serif Thai',serif}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #C9A227;outline-offset:2px}</style>
+</head>
+<body class="bg-white">
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-[#E3D9F5]">
+<nav class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+<a href="index.html" class="serif font-bold text-[#6B4FA3] text-lg">พอร์ตโฟลิโอ <span class="text-[#C9A227]">ใจดี</span></a>
+<div class="flex flex-wrap gap-1"><a href="index.html" class="px-3 py-2 rounded-full text-sm text-[#4B3A73] hover:bg-[#EDE6FA]">หน้าแรก</a><a href="about.html" class="px-3 py-2 rounded-full text-sm text-[#4B3A73] hover:bg-[#EDE6FA]">ประวัติส่วนตัว</a><a href="projects.html" class="px-3 py-2 rounded-full text-sm bg-[#6B4FA3] text-white">ผลงาน</a><a href="activities.html" class="px-3 py-2 rounded-full text-sm text-[#4B3A73] hover:bg-[#EDE6FA]">กิจกรรมและเกียรติบัตร</a><a href="contact.html" class="px-3 py-2 rounded-full text-sm text-[#4B3A73] hover:bg-[#EDE6FA]">ติดต่อ</a></div></nav></header>
+<main>
+<section class="max-w-6xl mx-auto px-4 pt-12"><h1 class="serif font-bold text-3xl text-[#4B3A73]">ผลงานและโครงงาน</h1>
+<div id="filters" class="flex flex-wrap gap-2 mt-5"><button data-f="ทั้งหมด" class="f px-4 py-2 rounded-full border border-[#6B4FA3] text-[#6B4FA3]">ทั้งหมด</button><button data-f="วิชาการ" class="f px-4 py-2 rounded-full border border-[#6B4FA3] text-[#6B4FA3]">วิชาการ</button><button data-f="กิจกรรม/สร้างสรรค์" class="f px-4 py-2 rounded-full border border-[#6B4FA3] text-[#6B4FA3]">กิจกรรม/สร้างสรรค์</button></div><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8"><article class="proj  bg-white rounded-2xl overflow-hidden border border-[#E3D9F5]" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน 1ของคุณ: images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=700&q=80" alt="ระบบรดน้ำต้นไม้อัตโนมัติด้วย IoT" loading="lazy" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs text-[#8A6D0B] font-semibold">วิชาการ</span>
+<h3 class="serif font-bold text-lg mt-1">ระบบรดน้ำต้นไม้อัตโนมัติด้วย IoT</h3>
+<button data-i="0" class="open mt-3 text-[#6B4FA3] font-semibold underline">ดูรายละเอียด</button></div></article><article class="proj  bg-white rounded-2xl overflow-hidden border border-[#E3D9F5]" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน 2ของคุณ: images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=700&q=80" alt="แอปคำนวณคาร์บอนฟุตพรินต์ของนักเรียน" loading="lazy" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs text-[#8A6D0B] font-semibold">วิชาการ</span>
+<h3 class="serif font-bold text-lg mt-1">แอปคำนวณคาร์บอนฟุตพรินต์ของนักเรียน</h3>
+<button data-i="1" class="open mt-3 text-[#6B4FA3] font-semibold underline">ดูรายละเอียด</button></div></article><article class="proj  bg-white rounded-2xl overflow-hidden border border-[#E3D9F5]" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน 3ของคุณ: images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="งานวิจัยการอ่านกับผลการเรียน" loading="lazy" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs text-[#8A6D0B] font-semibold">วิชาการ</span>
+<h3 class="serif font-bold text-lg mt-1">งานวิจัยการอ่านกับผลการเรียน</h3>
+<button data-i="2" class="open mt-3 text-[#6B4FA3] font-semibold underline">ดูรายละเอียด</button></div></article><article class="proj  bg-white rounded-2xl overflow-hidden border border-[#E3D9F5]" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน 4ของคุณ: images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=80" alt="แคมเปญลดขยะพลาสติกในโรงเรียน" loading="lazy" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs text-[#8A6D0B] font-semibold">กิจกรรม/สร้างสรรค์</span>
+<h3 class="serif font-bold text-lg mt-1">แคมเปญลดขยะพลาสติกในโรงเรียน</h3>
+<button data-i="3" class="open mt-3 text-[#6B4FA3] font-semibold underline">ดูรายละเอียด</button></div></article><article class="proj  bg-white rounded-2xl overflow-hidden border border-[#E3D9F5]" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน 5ของคุณ: images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=80" alt="วิดีโอสารคดีวัฒนธรรมชุมชน" loading="lazy" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs text-[#8A6D0B] font-semibold">กิจกรรม/สร้างสรรค์</span>
+<h3 class="serif font-bold text-lg mt-1">วิดีโอสารคดีวัฒนธรรมชุมชน</h3>
+<button data-i="4" class="open mt-3 text-[#6B4FA3] font-semibold underline">ดูรายละเอียด</button></div></article><article class="proj  bg-white rounded-2xl overflow-hidden border border-[#E3D9F5]" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงาน 6ของคุณ: images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=700&q=80" alt="นิทรรศการศิลปะรีไซเคิล" loading="lazy" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs text-[#8A6D0B] font-semibold">กิจกรรม/สร้างสรรค์</span>
+<h3 class="serif font-bold text-lg mt-1">นิทรรศการศิลปะรีไซเคิล</h3>
+<button data-i="5" class="open mt-3 text-[#6B4FA3] font-semibold underline">ดูรายละเอียด</button></div></article></div></section>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/60 p-4 overflow-y-auto" role="dialog" aria-modal="true"><div class="bg-white rounded-2xl max-w-2xl mx-auto my-8 overflow-hidden">
+<!-- เปลี่ยนเป็นรูปประกอบผลงานขนาดใหญ่ของคุณ: ใช้ images/project1.jpg ถึง project6.jpg (ระบบดึงจากการ์ดแต่ละใบอัตโนมัติ) -->
+<img id="mimg" src="" alt="" class="w-full aspect-video object-cover">
+<div class="p-6"><h2 id="mt" class="serif font-bold text-2xl"></h2><p id="md" class="mt-3 leading-relaxed"></p>
+<button id="close" class="inline-block px-6 py-3 rounded-full font-semibold bg-[#C9A227] text-[#2E2447] hover:bg-[#B8921F] mt-6">ปิด</button></div></div></div>
+</main>
+<footer class="bg-[#2E2447] text-[#E3D9F5] mt-16"><div class="max-w-6xl mx-auto px-4 py-8 flex flex-wrap justify-between gap-4 text-sm">
+<p class="serif text-[#E7C65A]">น้องใจดี ตัวอย่าง · Portfolio TCAS รอบที่ 1</p>
+<p>somchai.example@email.com · 08x-xxx-xxxx</p><p>© 2026 สงวนลิขสิทธิ์</p></div></footer>
+<script>const P=[{"t": "ระบบรดน้ำต้นไม้อัตโนมัติด้วย IoT", "d": "โครงงานวิทยาศาสตร์ใช้เซนเซอร์วัดความชื้นดินและบอร์ด ESP32 ควบคุมปั๊มน้ำ ผ่านมือถือ ได้รับรางวัลชนะเลิศระดับโรงเรียน ประหยัดน้ำได้ราว 40% จากการทดลอง 4 สัปดาห์"}, {"t": "แอปคำนวณคาร์บอนฟุตพรินต์ของนักเรียน", "d": "เว็บแอปให้เพื่อนในโรงเรียนบันทึกการเดินทางและการใช้พลังงานรายวัน เขียนด้วย JavaScript มีผู้ใช้ทดลอง 120 คน"}, {"t": "งานวิจัยการอ่านกับผลการเรียน", "d": "สำรวจนักเรียน ม.5 จำนวน 200 คน วิเคราะห์ความสัมพันธ์ระหว่างเวลาอ่านหนังสือกับคะแนนสอบ นำเสนอในงานวิชาการจังหวัด"}, {"t": "แคมเปญลดขยะพลาสติกในโรงเรียน", "d": "เป็นหัวหน้าทีม 8 คน ออกแบบโปสเตอร์ จัดจุดแยกขยะ และลดขยะพลาสติกได้ราวหนึ่งในสามภายในหนึ่งภาคเรียน"}, {"t": "วิดีโอสารคดีวัฒนธรรมชุมชน", "d": "ถ่ายทำและตัดต่อสารคดีความยาว 10 นาที เกี่ยวกับงานหัตถกรรมในท้องถิ่น ฉายในงานวันภาษาไทย"}, {"t": "นิทรรศการศิลปะรีไซเคิล", "d": "รวมผลงานศิลปะจากวัสดุเหลือใช้ของเพื่อน 15 คน จัดแสดงในห้องสมุดโรงเรียนเป็นเวลาหนึ่งสัปดาห์"}]
+const m=document.getElementById('modal');
+document.querySelectorAll('.open').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;
+ const src=b.closest('article').querySelector('img').src.replace(/w=\d+/,'w=1400');
+ mimg.src=src;mimg.alt=P[i].t;mt.textContent=P[i].t;md.textContent=P[i].d;m.classList.remove('hidden')});
+close.onclick=()=>m.classList.add('hidden');
+m.onclick=e=>{if(e.target===m)m.classList.add('hidden')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')m.classList.add('hidden')});
+function setF(f){document.querySelectorAll('.proj').forEach(c=>c.style.display=(f==='ทั้งหมด'||c.dataset.cat===f)?'':'none');
+ document.querySelectorAll('.f').forEach(b=>{const a=b.dataset.f===f;b.classList.toggle('bg-[#6B4FA3]',a);b.classList.toggle('text-white',a)})}
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>setF(b.dataset.f));setF('ทั้งหมด');</script>
+</body></html>
